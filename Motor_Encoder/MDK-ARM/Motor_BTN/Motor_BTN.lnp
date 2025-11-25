@@ -30,6 +30,7 @@
 "motor_btn\ad.o"
 "motor_btn\pid.o"
 "motor_btn\key.o"
+"motor_btn\led.o"
 --strict --scatter "Motor_BTN\Motor_BTN.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers

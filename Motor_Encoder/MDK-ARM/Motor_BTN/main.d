@@ -32,8 +32,13 @@ motor_btn\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
 motor_btn\main.o: ../Core/Inc/adc.h
 motor_btn\main.o: ../Core/Inc/tim.h
 motor_btn\main.o: ../Core/Inc/gpio.h
+motor_btn\main.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdio.h
+motor_btn\main.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
 motor_btn\main.o: ../Hardware/Inc/OLED.h
 motor_btn\main.o: ../Hardware/Inc/OLED_Data.h
 motor_btn\main.o: ../Hardware/Inc/Motor.h
 motor_btn\main.o: ../Hardware/Inc/Encoder.h
 motor_btn\main.o: ../Hardware/Inc/AD.h
+motor_btn\main.o: ../Hardware/Inc/Key.h
+motor_btn\main.o: ../Hardware/Inc/PID.h
+motor_btn\main.o: ../Hardware/Inc/LED.h

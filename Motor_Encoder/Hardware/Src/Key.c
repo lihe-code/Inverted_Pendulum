@@ -1,5 +1,5 @@
 #include "stm32f1xx_hal.h"                // Device header
-
+//目前KeyNum只有1
 uint8_t Key_Num;
 
 void Key_Init(void)
